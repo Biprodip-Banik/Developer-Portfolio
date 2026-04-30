@@ -3,7 +3,7 @@
     font-family: 'open sans', sans-serif;
 }
 .text-primary{
-    color: #fd6e0a;
+    color: #FD6E0A;
 }
 .btn-primary{
         height: 64px;
@@ -20,16 +20,22 @@
         color: #FD6E0A;
         border-color: #FD6E0A;
         font-size: 20px;
-        font-weight: 700px; 
-        margin-top: 5px;
-        padding: 20px 24px;
+        font-weight: 700; 
+        background: transparent;
+        padding: 17px 24px;
+        border-radius: 5px;
+    
 
+    }
+    .contact{
+        margin-right: 10px;
     }
 .header{
     background-color: #fff8f3;
     background-image:url('/images/header_bg.png'),url('/images/developer.png');
     background-repeat: no-repeat;
     background-position: right bottom, left;
+    padding-top: 50px;
 }
 .header-nav{
     font-size: 45;
@@ -84,9 +90,9 @@ nav li{
 
 .common-heading {
    font-size: 35px;
-   font-weight: 700;
+   font-weight: 700; 
    text-align: center;
-   padding-top: 100px;
+    padding-top: 100px;
 
 }
 .aboutme-description{
@@ -96,7 +102,8 @@ nav li{
 }
 .about-info{
     display: flex;
-    gap: 30px;
+    justify-content: space-between;
+    padding: 0 100px 130px 100px;
 }
 .about-description{
       text-align: center;
@@ -104,3 +111,148 @@ nav li{
 .icon{
     margin-right:10px; 
 }
+
+/* what i do css and pasapasir jonno display flex ar duitar modde gap er jonno justify content- space between ba gap o use kora jay */
+.what-i-do-card{
+    margin-top: 50px;
+    margin: 50px 230px 130px 230px;
+    display: flex;
+    gap: 24px;
+}
+.card-info{
+    box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+    padding: 30px;
+    border-radius: 10px;
+    width: 200px;
+}
+.what-i-do-h2{
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 20px;
+
+}
+.what-i-do-p{
+    color: #757575;
+    font-size: 18px;
+    
+}
+/*summary style */ 
+.summary-section
+{
+    display: flex;
+    margin: 0 230px 0 230px;
+
+} 
+.summary-h3{
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+.summary-h4{
+    font-size: 25px;
+    font-weight: 700;
+}
+.horizontal{
+    color: #d1d1d1;
+    margin-right: 50px;
+
+}
+.download-cv{ 
+    /*display flex bade justify center kaj korbe na*/
+    margin-top: 50px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+}
+/* footer section */
+.footer{
+    background-color: #FFF8F3;  
+    padding: 130px 230px 130px 230px;
+    display: flex;/*-- flex mane pasapasi,break hole por por ase */
+}
+
+.footer-h2{
+    margin-bottom: 20px;
+    font-size: 35px;
+    font-weight: 700 ;
+}
+
+.footer-p{
+    margin-bottom: 30px; 
+    margin-right: 50px;
+
+}
+.icon{
+    display: flex;
+    gap: 24px;
+}
+input[type="text"]{
+    border: none;
+    margin-bottom: 20px;
+    height: 64px;
+    width: 400px;
+    padding-left: 20px;
+    border-radius: 10px;
+}
+input[type="email"]{
+    border: none;
+    margin-bottom: 20px;
+    height: 64px;
+    width: 400px;
+    padding-left: 20px;
+    border-radius: 10px;
+}
+textarea{
+    border: none;
+    height: 180px;
+    width: 400px;
+    border-radius: 10px;
+    resize: none;
+    padding: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
